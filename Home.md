@@ -503,12 +503,12 @@
 
 例如：
 
-| 网站名称      | 网址                              |
-| --------- | ------------------------------- |
-| 阳光高考      | https://gaokao.chsi.com.cn/     |
-| 软科排行      | https://www.shanghairanking.cn/ |
-| 中国科教评价网   | http://www.nseac.com/           |
-| 上海交通大学招生办 | https://admissions.sjtu.edu.cn/ |
+| 网站名称    | 网址                              |
+| ------- | ------------------------------- |
+| 阳光高考    | https://gaokao.chsi.com.cn/     |
+| 软科排行    | https://www.shanghairanking.cn/ |
+| 中国科教评价网 | http://www.nseac.com/           |
+|上海交通大学招生办|https://admissions.sjtu.edu.cn/|
 
 等等等等，以及各类的志愿填报工具。此外，还可以关注目标院校的招生简章和分数线。固原市中学在每年高考结束后，都会给考生两本高考志愿填报手册，一本记录着全国所有院校开设的所有专业，一本记录着全国所有院校的录取分数线（最低分，最高分，平均分），这无疑是非常有帮助的工具。通过官方考试院发布的一分一段表，在记录着分数线的那本书上找到你的位次区间，再在这个区间内查看你合适的院校所开设的专业，并且做足它们的情报工作，对专业和院校进行选择。
 
@@ -788,6 +788,92 @@ $'GPA=\frac{\sum（coursegradepoint\times coursecredits）}{\sum（creditsofrequ
 
 **1.4刷网课与校园跑**<a id="section18"></a>
 
+* **刷网课**
+
+一些学校有网课的学分限制，也有些课程的平时分有网课的组成，并且有些对应的网课平台有很恶心的反放置刷课机制（例如每十分钟跳出一个问题弹窗，以防止你放一晚上课人却跑去睡觉）。有些同学会彻夜的播放手机，守在手机或电脑边。
+这些网课或许有很棒的课程，但大多的实用性并不敢恭维。在我们的教育完整化之前，我们仍然得想办法先过了这些网课，例如合理地使用一些工具。
+我们这里以学习通和Microsoft Edge浏览器为例：
+
+1.首先在浏览器打开[脚本猫网站](https://scriptcat.org/zh-CN/ "喵呜")并点击“将scriptcat添加到Edge”；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/1.png)
+
+2.在安装扩展一栏点击Microsoft Edge，当然如果你是别的浏览器，请点击其他选项；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/2.png)
+
+3.打开后我们不难发现右上角有  获取  按钮，我们点击它，然后会弹出提示我们再点击添加扩展就OK了；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/3.png)
+
+4.点击右上角插件按钮找到刚获取的扩展脚本猫打开它，然后点击主页的图标进入脚本猫主页；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/4.png)
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/5.png)
+
+5.打开主页后，我们点击新建脚本，然后点击新建普通脚本，新建后我们要把脚本文件的内容粘贴在这；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/6.png)
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/7.png)
+
+6.[脚本来源](https://scriptcat.org/zh-CN/script-show-page/3396) （这里以该脚本为例，实质上还有很多脚本大家可以自己Google），并点击安装脚本；
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/8.png)
+
+* **刷校园跑**
+
+我个人来讲十分不提倡使用科技来刷校园跑，每天两公里的慢跑对我们的身心无疑都有健康且积极的作用。
+
+1. 需要我们下载好一个虚拟机APP，本人用的是光速虚拟机（别的虚拟机没有进行测试，各位自行考虑）图标如下：
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/9.png)
+
+2. 打开虚拟机；选择安卓7ROM；这个可以白嫖并且够用了，别的要掏钱。
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/10.png)
+
+3. 设置那一栏不用动即可；点击播放图标，即启动了虚拟机
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/11.png)
+
+4.开启超级用户（默认可能并未开启，需要我们手动开启，赋予权限）。首先是打开后的如下界面，点击右下角的功能设置。进入设置
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/13.png)
+
+5.点击显示设置，找到开启超级用户界面，然后打开，如下图所示
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/14.png)
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/15.png)
+
+6.此时我们已经做好了基本工作，接下来我们需要在虚拟机下好位置路线模拟软件和校园跑软件；可以在实体机下好后进行导入，也可在虚拟机浏览器搜索直接下载；大家可以尝试一下哪个能用用哪个方法；校园跑软件是学校规定，不在赘述，这是说一下位置模拟软件下载Fake Location；应用信息如下图所示，大家可以直接搜索下载，不要下错了哈。
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/16.png)
+
+7. 然后在虚拟机里面打开Fake Location;此时需要注册一个账号（进行路线模拟需要专业版，9元一个月，很便宜的）在设置内进行如图调试
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/17.png)
+
+8.然后打开路线模拟，点击加号键进入到地图，自行搜索好自己的学校，然后找到操场哪里根据摇杆描出模拟的路线，点击对号即可。
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/18.png)
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/19.png)
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/20.png)
+
+9.注意循环开启，运动速度调试正确合理。
+
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/21.png)
+
+10.此时，我们已经大功告成，在虚拟内，打开校园跑软件（创高，乐跑等），登录好自己账号；选择和Fake Location一致的场地。然后让他自己奔跑吧。
+
+注意：不同手机略有不同，且HUAWEI，Apple可能超级用户模式无法打开，此文章仅供参考。
+
+（攻略摘自CSDN社区[@invincible_Tang](https://blog.csdn.net/weixin_74801903)）
+
 #### 2.挂科与重修<a id="section19"></a>
 
 关于挂科，一般都是指最终课程评价成绩为59分及以下，可能会影响奖学金和助学金，一般有挂科记录或n门及以上挂科记录是不会被选入保研名单的，即使你重修过了。不过不同的学校有不同的相应制度与规定，具体可以在录取后询问学长学姐。
@@ -940,6 +1026,8 @@ Simon Tatham 写过一篇名为《[有效地报告Bug](https://www.chiark.greene
 
 北欧传说中，神王奥丁有两只乌鸦，它们分别叫做Thought（思想）和Memory（记忆）。每天在破晓时飞向人间，黄昏时返回神界。在北美洲西北海岸和西伯利亚东部的土著社群中，乌鸦通常被看作是精神领袖，象征着智慧、自由与不羁的精神。
 
+![这大概是一个图片](https://github.com/MrRestrain/GFS/blob/main/GFSima/22.png)
+
 2011年9月，哈萨克斯坦的程序员Alexandra Elbakyan因为无法忍受知识被收费平台的垄断，于是在哈萨克斯坦的阿拉木图创建了“Sci-Hub”，其图标为一只衔着钥匙的乌鸦。她通过黑客技术从各收费平台盗取了4800万份科研文献，成为了名副其实的“盗火者”。在欧美的已有法律上，毫无疑问，她建立的Sci-Hub有着大规模的被法律判为非法的侵权行为，以致她在法庭上屡战屡败；但在科学道义上，却合乎情理，得到众多研究者的支持。因此，这也给她带来了赞美、批评、诉讼以及一个接着一个的追捕令。
 
 如今这一项目已经有88000万篇学术文献，在我写下这段文字的这一个小时有57767人正在访问它，成为每个科研工作者不能公开明说但心中常怀感激的平台。
@@ -1021,5 +1109,3 @@ Simon Tatham 写过一篇名为《[有效地报告Bug](https://www.chiark.greene
 *九、群众观念上：*
 
 *喜欢爬在群众头上发号施令，不深入群众，对阶级没有明确的爱和憎，只是站在当中，对劳动大众可怜，对地主无所谓。*
-
-
